@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us · 关于我们 — Lotus Health</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo"><span class="logo-mark">✿</span><span data-i18n="brand"></span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html" data-i18n="nav_home"></a></li>
+          <li><a href="about.html" class="active" data-i18n="nav_about"></a></li>
+          <li><a href="services.html" data-i18n="nav_services"></a></li>
+          <li><a href="booking.html" data-i18n="nav_booking"></a></li>
+          <li><a href="intake.html" data-i18n="nav_intake"></a></li>
+          <li><button class="lang-btn" id="langToggle">中文</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-head"><div class="container"><h1 data-i18n="about_title"></h1></div></div>
+
+  <!-- Story -->
+  <section>
+    <div class="container info-block">
+      <h2 class="section-title" data-i18n="story_title"></h2>
+      <p data-i18n="story_body"></p>
+    </div>
+  </section>
+
+  <!-- Doctors -->
+  <section class="alt">
+    <div class="container">
+      <h2 class="section-title" data-i18n="doctors_title"></h2>
+      <div class="grid grid-3">
+        <div class="card doc-card">
+          <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=300&q=80" alt="Dr. Linh Nguyen">
+          <h3 data-i18n="doc1_name"></h3>
+          <p class="lang" data-i18n="doc1_lang"></p>
+          <p class="qual" data-i18n="doc1_qual"></p>
+        </div>
+        <div class="card doc-card">
+          <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=300&q=80" alt="Dr. Mei Chen">
+          <h3 data-i18n="doc2_name"></h3>
+          <p class="lang" data-i18n="doc2_lang"></p>
+          <p class="qual" data-i18n="doc2_qual"></p>
+        </div>
+        <div class="card doc-card">
+          <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=300&q=80" alt="Dr. James Tan">
+          <h3 data-i18n="doc3_name"></h3>
+          <p class="lang" data-i18n="doc3_lang"></p>
+          <p class="qual" data-i18n="doc3_qual"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section>
+    <div class="container">
+      <h2 class="section-title" data-i18n="values_title"></h2>
+      <div class="grid grid-3">
+        <div class="card"><div class="icon">🤝</div><h3 data-i18n="value_1_t"></h3><p data-i18n="value_1_b"></p></div>
+        <div class="card"><div class="icon">🌐</div><h3 data-i18n="value_2_t"></h3><p data-i18n="value_2_b"></p></div>
+        <div class="card"><div class="icon">🩺</div><h3 data-i18n="value_3_t"></h3><p data-i18n="value_3_b"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Accreditations -->
+  <section class="alt">
+    <div class="container info-block">
+      <h2 class="section-title" data-i18n="accred_title"></h2>
+      <p data-i18n="accred_body"></p>
+      <p style="margin-top:1.2rem;font-weight:600;color:var(--teal);">RNZCGP · Health New Zealand · Te Whatu Ora</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h4 data-i18n="footer_addr_label"></h4><p data-i18n="footer_addr"></p></div>
+        <div>
+          <h4 data-i18n="footer_phone_label"></h4><p><a href="tel:+6444990000">+64 4 499 0000</a></p>
+          <h4 style="margin-top:1rem;" data-i18n="footer_email_label"></h4><p><a href="mailto:hello@lotushealth.example">hello@lotushealth.example</a></p>
+        </div>
+        <div><h4 data-i18n="footer_hours_label"></h4><p data-i18n="footer_hours"></p></div>
+      </div>
+      <div class="footer-bottom"><span data-i18n="footer_copy"></span></div>
+    </div>
+  </footer>
+
+  <script src="js/lang.js"></script>
+</body>
+</html>

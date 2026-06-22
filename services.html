@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services · 诊疗服务 — Lotus Health</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo"><span class="logo-mark">✿</span><span data-i18n="brand"></span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html" data-i18n="nav_home"></a></li>
+          <li><a href="about.html" data-i18n="nav_about"></a></li>
+          <li><a href="services.html" class="active" data-i18n="nav_services"></a></li>
+          <li><a href="booking.html" data-i18n="nav_booking"></a></li>
+          <li><a href="intake.html" data-i18n="nav_intake"></a></li>
+          <li><button class="lang-btn" id="langToggle">中文</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-head"><div class="container"><h1 data-i18n="services_title"></h1></div></div>
+
+  <!-- GP services -->
+  <section>
+    <div class="container">
+      <h2 class="section-title" data-i18n="gp_title"></h2>
+      <ul class="svc-list">
+        <li data-i18n="svc_1"></li>
+        <li data-i18n="svc_2"></li>
+        <li data-i18n="svc_3"></li>
+        <li data-i18n="svc_4"></li>
+        <li data-i18n="svc_5"></li>
+        <li data-i18n="svc_6"></li>
+        <li data-i18n="svc_7"></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Fees -->
+  <section class="alt">
+    <div class="container">
+      <h2 class="section-title" data-i18n="fees_title"></h2>
+      <div style="max-width:620px;margin:0 auto;">
+        <table>
+          <thead><tr><th data-i18n="fees_col_type"></th><th data-i18n="fees_col_fee"></th></tr></thead>
+          <tbody>
+            <tr><td data-i18n="fees_row1"></td><td data-i18n="fees_row1_v"></td></tr>
+            <tr><td data-i18n="fees_row2"></td><td data-i18n="fees_row2_v"></td></tr>
+            <tr><td data-i18n="fees_row3"></td><td data-i18n="fees_row3_v"></td></tr>
+          </tbody>
+        </table>
+        <p class="note" data-i18n="fees_note"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- After hours + ACC -->
+  <section>
+    <div class="container">
+      <div class="info-block">
+        <h3 data-i18n="afterhours_title"></h3>
+        <p data-i18n="afterhours_body"></p>
+      </div>
+      <div class="info-block">
+        <h3 data-i18n="acc_title"></h3>
+        <p data-i18n="acc_body"></p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h4 data-i18n="footer_addr_label"></h4><p data-i18n="footer_addr"></p></div>
+        <div>
+          <h4 data-i18n="footer_phone_label"></h4><p><a href="tel:+6444990000">+64 4 499 0000</a></p>
+          <h4 style="margin-top:1rem;" data-i18n="footer_email_label"></h4><p><a href="mailto:hello@lotushealth.example">hello@lotushealth.example</a></p>
+        </div>
+        <div><h4 data-i18n="footer_hours_label"></h4><p data-i18n="footer_hours"></p></div>
+      </div>
+      <div class="footer-bottom"><span data-i18n="footer_copy"></span></div>
+    </div>
+  </footer>
+
+  <script src="js/lang.js"></script>
+</body>
+</html>

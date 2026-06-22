@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Now · 在线预约 — Lotus Health</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo"><span class="logo-mark">✿</span><span data-i18n="brand"></span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html" data-i18n="nav_home"></a></li>
+          <li><a href="about.html" data-i18n="nav_about"></a></li>
+          <li><a href="services.html" data-i18n="nav_services"></a></li>
+          <li><a href="booking.html" class="active" data-i18n="nav_booking"></a></li>
+          <li><a href="intake.html" data-i18n="nav_intake"></a></li>
+          <li><button class="lang-btn" id="langToggle">中文</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-head"><div class="container"><h1 data-i18n="booking_title"></h1></div></div>
+
+  <section>
+    <div class="container">
+      <p class="info-block" style="margin-bottom:2rem;" data-i18n="booking_intro"></p>
+      <div class="disclaimer" data-i18n="booking_disclaimer"></div>
+
+      <div class="success-msg" id="successMsg" data-i18n="booking_success"></div>
+
+      <form class="form-wrap" id="bookingForm" action="https://formspree.io/f/yourFormId" method="POST">
+        <div class="form-grid">
+          <div class="field">
+            <label data-i18n="f_name"></label><span class="req">*</span>
+            <input type="text" name="full_name" required>
+          </div>
+          <div class="field">
+            <label data-i18n="f_dob"></label>
+            <input type="date" name="dob">
+          </div>
+          <div class="field">
+            <label data-i18n="f_phone"></label><span class="req">*</span>
+            <input type="tel" name="phone" required>
+          </div>
+          <div class="field">
+            <label data-i18n="f_email"></label>
+            <input type="email" name="email">
+          </div>
+          <div class="field">
+            <label data-i18n="f_doctor"></label>
+            <select name="preferred_doctor">
+              <option value="" data-i18n="opt_any"></option>
+              <option value="Dr. Linh Nguyen" data-i18n="doc1_name"></option>
+              <option value="Dr. Mei Chen" data-i18n="doc2_name"></option>
+              <option value="Dr. James Tan" data-i18n="doc3_name"></option>
+            </select>
+          </div>
+          <div class="field">
+            <label data-i18n="f_appt_type"></label>
+            <select name="appt_type">
+              <option value="" data-i18n="select_placeholder"></option>
+              <option value="Standard" data-i18n="opt_standard"></option>
+              <option value="Long" data-i18n="opt_long"></option>
+              <option value="Phone" data-i18n="opt_phone"></option>
+            </select>
+          </div>
+          <div class="field">
+            <label data-i18n="f_pref_date"></label>
+            <input type="date" name="preferred_date">
+          </div>
+          <div class="field">
+            <label data-i18n="f_pref_time"></label>
+            <select name="preferred_time">
+              <option value="" data-i18n="select_placeholder"></option>
+              <option value="Morning" data-i18n="opt_morning"></option>
+              <option value="Afternoon" data-i18n="opt_afternoon"></option>
+            </select>
+          </div>
+          <div class="field full">
+            <label data-i18n="f_lang_pref"></label>
+            <select name="language_pref">
+              <option value="" data-i18n="select_placeholder"></option>
+              <option value="English" data-i18n="opt_english"></option>
+              <option value="Mandarin" data-i18n="opt_mandarin"></option>
+              <option value="Vietnamese" data-i18n="opt_viet"></option>
+            </select>
+          </div>
+          <div class="field full">
+            <label data-i18n="f_reason"></label>
+            <textarea name="reason"></textarea>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary btn-lg" data-i18n="btn_submit"></button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h4 data-i18n="footer_addr_label"></h4><p data-i18n="footer_addr"></p></div>
+        <div>
+          <h4 data-i18n="footer_phone_label"></h4><p><a href="tel:+6444990000">+64 4 499 0000</a></p>
+          <h4 style="margin-top:1rem;" data-i18n="footer_email_label"></h4><p><a href="mailto:hello@lotushealth.example">hello@lotushealth.example</a></p>
+        </div>
+        <div><h4 data-i18n="footer_hours_label"></h4><p data-i18n="footer_hours"></p></div>
+      </div>
+      <div class="footer-bottom"><span data-i18n="footer_copy"></span></div>
+    </div>
+  </footer>
+
+  <script src="js/lang.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+</html>

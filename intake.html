@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intake Form · 登记表 — Lotus Health</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo"><span class="logo-mark">✿</span><span data-i18n="brand"></span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html" data-i18n="nav_home"></a></li>
+          <li><a href="about.html" data-i18n="nav_about"></a></li>
+          <li><a href="services.html" data-i18n="nav_services"></a></li>
+          <li><a href="booking.html" data-i18n="nav_booking"></a></li>
+          <li><a href="intake.html" class="active" data-i18n="nav_intake"></a></li>
+          <li><button class="lang-btn" id="langToggle">中文</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-head"><div class="container"><h1 data-i18n="intake_title"></h1></div></div>
+
+  <section>
+    <div class="container">
+      <p class="info-block" style="margin-bottom:2rem;" data-i18n="intake_intro"></p>
+
+      <div class="success-msg" id="successMsg" data-i18n="intake_success"></div>
+
+      <form class="form-wrap" id="intakeForm" action="https://formspree.io/f/yourFormId" method="POST">
+
+        <!-- Part A -->
+        <fieldset class="fieldset">
+          <legend data-i18n="partA"></legend>
+          <div class="form-grid">
+            <div class="field"><label data-i18n="f_name"></label><span class="req">*</span><input type="text" name="full_name" required></div>
+            <div class="field"><label data-i18n="i_pref_name"></label><input type="text" name="preferred_name"></div>
+            <div class="field"><label data-i18n="f_dob"></label><input type="date" name="dob"></div>
+            <div class="field">
+              <label data-i18n="i_gender"></label>
+              <select name="gender">
+                <option value="" data-i18n="select_placeholder"></option>
+                <option value="Male" data-i18n="opt_male"></option>
+                <option value="Female" data-i18n="opt_female"></option>
+                <option value="Non-binary" data-i18n="opt_nonbinary"></option>
+                <option value="Prefer not to say" data-i18n="opt_noanswer"></option>
+              </select>
+            </div>
+            <div class="field"><label data-i18n="i_nhi"></label><input type="text" name="nhi"></div>
+            <div class="field"><label data-i18n="f_phone"></label><span class="req">*</span><input type="tel" name="phone" required></div>
+            <div class="field full"><label data-i18n="i_address"></label><input type="text" name="address"></div>
+            <div class="field"><label data-i18n="f_email"></label><input type="email" name="email"></div>
+            <div class="field"><label data-i18n="i_emergency"></label><input type="text" name="emergency_contact"></div>
+          </div>
+        </fieldset>
+
+        <!-- Part B -->
+        <fieldset class="fieldset">
+          <legend data-i18n="partB"></legend>
+          <div class="form-grid">
+            <div class="field full"><label data-i18n="i_meds"></label><textarea name="medications"></textarea></div>
+            <div class="field"><label data-i18n="i_allergies"></label><input type="text" name="allergies"></div>
+            <div class="field"><label data-i18n="i_surgeries"></label><input type="text" name="surgeries"></div>
+            <div class="field full">
+              <label data-i18n="i_chronic"></label>
+              <div class="checks">
+                <label class="check"><input type="checkbox" name="chronic" value="Diabetes"><span data-i18n="chk_diabetes"></span></label>
+                <label class="check"><input type="checkbox" name="chronic" value="Hypertension"><span data-i18n="chk_hyper"></span></label>
+                <label class="check"><input type="checkbox" name="chronic" value="Asthma"><span data-i18n="chk_asthma"></span></label>
+                <label class="check"><input type="checkbox" name="chronic" value="Heart disease"><span data-i18n="chk_heart"></span></label>
+                <label class="check"><input type="checkbox" name="chronic" value="Other"><span data-i18n="chk_other"></span></label>
+              </div>
+            </div>
+            <div class="field full"><label data-i18n="i_family"></label><textarea name="family_history"></textarea></div>
+          </div>
+        </fieldset>
+
+        <!-- Part C -->
+        <fieldset class="fieldset">
+          <legend data-i18n="partC"></legend>
+          <div class="form-grid">
+            <div class="field">
+              <label data-i18n="i_smoking"></label>
+              <select name="smoking">
+                <option value="" data-i18n="select_placeholder"></option>
+                <option value="Never" data-i18n="opt_never"></option>
+                <option value="Former" data-i18n="opt_former"></option>
+                <option value="Current" data-i18n="opt_current"></option>
+              </select>
+            </div>
+            <div class="field"><label data-i18n="i_alcohol"></label><input type="text" name="alcohol"></div>
+            <div class="field"><label data-i18n="i_exercise"></label><input type="text" name="exercise"></div>
+          </div>
+        </fieldset>
+
+        <!-- Part D -->
+        <fieldset class="fieldset">
+          <legend data-i18n="partD"></legend>
+          <div class="form-grid">
+            <div class="field">
+              <label data-i18n="i_lang_pref"></label>
+              <select name="language_pref">
+                <option value="" data-i18n="select_placeholder"></option>
+                <option value="English" data-i18n="opt_english"></option>
+                <option value="Mandarin" data-i18n="opt_mandarin"></option>
+                <option value="Vietnamese" data-i18n="opt_viet"></option>
+              </select>
+            </div>
+            <div class="field">
+              <label data-i18n="i_interpreter"></label>
+              <select name="interpreter">
+                <option value="" data-i18n="select_placeholder"></option>
+                <option value="Yes" data-i18n="opt_yes"></option>
+                <option value="No" data-i18n="opt_no"></option>
+              </select>
+            </div>
+            <div class="field full"><label data-i18n="i_hear"></label><input type="text" name="referral_source"></div>
+          </div>
+        </fieldset>
+
+        <div class="privacy">
+          <strong data-i18n="privacy_title"></strong>
+          <span data-i18n="privacy_body"></span>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary btn-lg" data-i18n="btn_submit"></button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h4 data-i18n="footer_addr_label"></h4><p data-i18n="footer_addr"></p></div>
+        <div>
+          <h4 data-i18n="footer_phone_label"></h4><p><a href="tel:+6444990000">+64 4 499 0000</a></p>
+          <h4 style="margin-top:1rem;" data-i18n="footer_email_label"></h4><p><a href="mailto:hello@lotushealth.example">hello@lotushealth.example</a></p>
+        </div>
+        <div><h4 data-i18n="footer_hours_label"></h4><p data-i18n="footer_hours"></p></div>
+      </div>
+      <div class="footer-bottom"><span data-i18n="footer_copy"></span></div>
+    </div>
+  </footer>
+
+  <script src="js/lang.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+</html>
