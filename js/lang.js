@@ -16,7 +16,7 @@ const I18N = {
   nav_intake:       { en: "Intake Form",             zh: "登记表" },
 
   footer_addr_label:{ en: "Address",                 zh: "地址" },
-  footer_addr:      { en: "Level 2, 88 Willis Street, Wellington CBD 6011", zh: "惠灵顿中央商务区威利斯街88号2楼，6011" },
+  footer_addr:      { en: "Level 2, 123 Example Street, Te Aro, Wellington 6011 (demo address)", zh: "惠灵顿蒂阿罗区示例街123号2楼，6011（演示地址）" },
   footer_phone_label:{ en: "Phone",                  zh: "电话" },
   footer_email_label:{ en: "Email",                  zh: "电子邮件" },
   footer_hours_label:{ en: "Hours",                  zh: "诊所时间" },
